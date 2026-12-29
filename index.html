@@ -1,139 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rafael Alves — Desenvolvedor</title>
-
-<!-- Meta Tags para SEO e Partilha em Redes Sociais (Open Graph) -->
-<meta name="description" content="Portfólio de Rafael Alves, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor web focado em landing pages e aplicações Django.">
-<meta property="og:title" content="Rafael Alves — Desenvolvedor & Freelancer">
-<meta property="og:description" content="Conheça os meus projetos em Django, HTML, CSS, JavaScript e trabalhos como freelancer em landing pages.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://github.com/RafaelAlves021">
-<meta property="og:image" content="https://raw.githubusercontent.com/RafaelAlves021/RafaelAlves021/main/preview.png">
-
-<!-- Twitter Cards -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rafael Alves — Desenvolvedor & Freelancer">
-<meta name="twitter:description" content="Conheça os meus projetos em Django, HTML, CSS, JavaScript e trabalhos como freelancer em landing pages.">
-<meta name="twitter:image" content="https://raw.githubusercontent.com/RafaelAlves021/RafaelAlves021/main/preview.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <title>Rafael Alves | Desenvolvedor Full Stack</title>
+  <meta name="description" content="Desenvolvedor full stack no Rio de Janeiro. Crio sistemas web sob medida, lojas virtuais e landing pages. Conheça meus projetos e entre em contato.">
+  <meta property="og:title" content="Rafael Alves | Desenvolvedor Full Stack">
+  <meta property="og:description" content="Conheça meus projetos de desenvolvimento web, de sites comerciais a sistemas completos em Python e Django.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="assets/rio.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/code.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.11-.75.41-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.07 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.23-1.5 3.2-1.19 3.2-1.19.64 1.59.24 2.77.12 3.07.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.06.79 2.15v3.19c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.5 8.3h3.1v10H4.5ZM6 4.3a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6Zm3.7 5v10h3.1v-4.94c0-1.3.25-2.55 1.87-2.55 1.6 0 1.62 1.48 1.62 2.65v4.84h3.12v-5.47c0-2.68-.58-4.75-3.72-4.75-1.51 0-2.53.83-2.95 1.62h-.04V9.3Z"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+  </svg>
 
-<div class="noise-overlay" aria-hidden="true"></div>
-
-<header class="tabbar">
-  <div class="tabbar-inner">
-    <div class="brand">
-      <span class="brand-dot"></span>
-      <span>Rafael Alves</span>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#topo" aria-label="Rafael Alves, início">
+        <img src="assets/code.svg" width="33" height="26" alt="">
+        <span>rafael<span class="accent">.dev</span></span>
+      </a>
+      <button class="toggle" type="button" aria-label="Menu principal" aria-expanded="false" aria-controls="menu" hidden>
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav id="menu" aria-label="Principal">
+        <a href="#topo" aria-current="location">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="social">
+        <a href="https://github.com/RafaelAlves021" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/rafael-alves-da-silva-5a714a42a" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a>
+      </div>
     </div>
-    <nav class="tabs">
-      <a href="#sobre" class="tab">Sobre</a>
-      <a href="#projetos" class="tab">Projetos</a>
-      <a href="#stack" class="tab">Stack</a>
-      <a href="#contato" class="tab">Contato</a>
-    </nav>
-  </div>
-</header>
+  </header>
 
-<main>
-
-  <section class="hero" id="topo">
-    <!-- Badge de Status Profissional Atualizada -->
-    <div class="hero-badge">
-      <span class="badge-dot"></span> Disponível para freelas
-    </div>
-
-    <div class="terminal">
-      <div class="terminal-bar">
-        <div class="terminal-dots">
-          <span></span><span></span><span></span>
+  <main>
+    <section class="hero" id="topo" aria-labelledby="nome">
+      <img class="scene" src="assets/rio.webp" width="1536" height="1024" alt="" fetchpriority="high">
+      <div class="wrap">
+        <div class="status">Disponível para projetos</div>
+        <h1 id="nome">Rafael Alves<span class="accent">.</span></h1>
+        <p class="role">Desenvolvedor Full Stack<span aria-hidden="true">_</span></p>
+        <p class="intro">Crio sistemas web sob medida, de landing pages a lojas virtuais e plataformas completas em Python e Django.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projetos">Ver projetos <svg><use href="#down"/></svg></a>
+          <a class="btn" href="#contato"><svg><use href="#mail"/></svg> Fale comigo</a>
         </div>
       </div>
-      <div class="terminal-body">
-        <p class="line typed" id="typed-line"></p>
-        <p class="line line-muted" id="line-role"></p>
+    </section>
+
+    <section class="wrap section about" id="sobre" aria-labelledby="bio">
+      <div>
+        <h2 id="bio">Sobre mim</h2>
+        <p>Estou no <strong>3º período de Análise e Desenvolvimento de Sistemas</strong> na Anhanguera, com conclusão prevista para julho de 2028.</p>
+        <p>Como <strong>freelancer</strong>, desenvolvo e vendo sistemas web sob medida. Meus projetos incluem sites comerciais, uma loja virtual e uma plataforma de delivery.</p>
+        <p>Também busco um <strong>estágio em TI</strong> nas áreas de desenvolvimento, suporte técnico ou infraestrutura.</p>
+        <div class="location">
+          <svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+          Rio de Janeiro, RJ
+        </div>
       </div>
-    </div>
-
-    <div class="hero-meta">
-      <a href="#projetos" class="btn-primary">Ver projetos <span class="arrow">↓</span></a>
-      <a href="https://github.com/RafaelAlves021" target="_blank" rel="noopener" class="btn-ghost">
-        <svg class="github-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-        github.com/RafaelAlves021
-      </a>
-    </div>
-  </section>
-
-  <section class="section" id="sobre">
-    <div class="section-head">
-      <span class="file-icon">Sobre</span>
-    </div>
-    <div class="section-body prose">
-      <p>Estou no 2º período de <strong>Análise e Desenvolvimento de Sistemas</strong> na Anhanguera, com conclusão prevista para julho de 2028. Atualmente, foco os meus estudos e dedico-me a atuar como <strong>freelancer na criação e venda de landing pages</strong>, ajudando negócios a marcar presença online e converter visitantes em clientes através de código limpo e responsivo.</p>
-      <p>Estou procurando um estágio em TI: desenvolvimento front-end, desenvolvimento back-end, desenvolvimento web, suporte técnico, help desk, infraestrutura ou sistemas. Aprendo rápido, entrego o que combino e gosto de resolver problemas reais — os projetos abaixo nasceram de demandas práticas do mercado.</p>
-    </div>
-  </section>
-
-  <section class="section" id="projetos">
-    <div class="section-head">
-      <span class="file-icon">Projetos</span>
-    </div>
-
-    <!-- Barra de Filtros Dinâmicos -->
-    <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">todos</button>
-      <button class="filter-btn" data-filter="landing">landing pages</button>
-      <button class="filter-btn" data-filter="backend">back-end</button>
-      <button class="filter-btn" data-filter="institutional">institucional</button>
-    </div>
-
-    <!-- Contentor onde o JavaScript injeta os projetos dinamicamente -->
-    <div class="projects-container" id="projects-container"></div>
-
-    <a href="https://github.com/RafaelAlves021" target="_blank" rel="noopener" class="more-projects">mais projetos no github →</a>
-  </section>
-
-  <section class="section" id="stack">
-    <div class="section-head">
-      <span class="file-icon">Stack</span>
-    </div>
-    <div class="stack-grid">
-      <div class="stack-item"><span class="stack-key">linguagens</span><span class="stack-val">HTML, CSS, JavaScript, Python</span></div>
-      <div class="stack-item"><span class="stack-key">frameworks</span><span class="stack-val">Bootstrap, Django</span></div>
-      <div class="stack-item"><span class="stack-key">serviços / freela</span><span class="stack-val">Desenvolvimento de Sistemas Web & Landing Pages</span></div>
-      <div class="stack-item"><span class="stack-key">interesse</span><span class="stack-val">front-end e back-end</span></div>
-    </div>
-  </section>
-
-  <section class="section" id="contato">
-    <div class="section-head">
-      <span class="file-icon">Contato</span>
-    </div>
-    <div class="contact-box">
-      <p class="contact-line">Baseado no Rio de Janeiro — aberto a estágio em TI e freelas de desenvolvimento.</p>
-      <div class="contact-links">
-        <a href="https://github.com/RafaelAlves021" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:rflads23@gmail.com">E-mail</a>
-        <a href="https://www.linkedin.com/in/rafael-alves-da-silva-5a714a42a" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://wa.me/5521974785135" target="_blank" rel="noopener">WhatsApp</a>
+      <div id="stack">
+        <h2>Minha stack</h2>
+        <ul class="tech-list">
+          <li><img src="assets/python.svg" alt="">Python</li>
+          <li><img src="assets/django.svg" alt="">Django</li>
+          <li><img src="assets/javascript.svg" alt="">JavaScript</li>
+          <li><img src="assets/html5.svg" alt="">HTML5</li>
+          <li><img src="assets/css3.svg" alt="">CSS3</li>
+          <li><img src="assets/bootstrap.svg" alt="">Bootstrap</li>
+        </ul>
       </div>
-    </div>
-  </section>
+    </section>
 
-</main>
+    <section class="section wrap" id="projetos" aria-labelledby="portfolio">
+      <div class="projects-head">
+        <h2 id="portfolio">Projetos</h2>
+        <div class="filters" role="group" aria-label="Filtrar projetos" hidden>
+          <button data-filter="all" aria-pressed="true">Todos</button>
+          <button data-filter="web" aria-pressed="false">Sistemas web</button>
+          <button data-filter="landing" aria-pressed="false">Landing pages</button>
+          <button data-filter="site" aria-pressed="false">Institucional</button>
+        </div>
+      </div>
+      <div class="projects" aria-live="polite">
+        <article data-type="web">
+          <svg class="project-icon" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-9H6M10 20a1 1 0 1 1-2 0 1 1 0 1 1 2 0Zm10 0a1 1 0 1 1-2 0 1 1 0 1 1 2 0Z"/></svg>
+          <h3>KeroTech Store</h3>
+          <p>Loja virtual com cadastro de clientes, catálogo dinâmico e carrinho de compras. Um painel permite gerenciar os produtos da loja.</p>
+          <ul><li>Python</li><li>Django</li><li>HTML/CSS</li><li>JavaScript</li></ul>
+        </article>
+        <article data-type="web">
+          <svg class="project-icon" viewBox="0 0 24 24"><path d="M2 5h12v13H8m-4 0H2m12-9h5l3 5v4h-2m-4 0h-2M2 10h6m-6 4h4"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+          <h3>Sistema de Delivery Web</h3>
+          <p>Plataforma de delivery com login de usuários e painel administrativo para atualizar o cardápio e acompanhar pedidos em tempo real.</p>
+          <ul><li>Python</li><li>Django</li><li>HTML/CSS</li><li>JavaScript</li></ul>
+        </article>
+        <article data-type="landing">
+          <svg class="project-icon" viewBox="0 0 24 24"><path d="m10 4 2.3 7 6.7 2-6.7 2-2.3 7-2.3-7L1 13l6.7-2L10 4ZM19 2v6m-3-3h6"/></svg>
+          <h3><a href="https://espaconataliamoraes.com.br/" target="_blank" rel="noopener">Espaço Natália Moraes<svg><use href="#arrow"/></svg></a></h3>
+          <p>Landing page para um salão em Benfica, com serviços, equipe e depoimentos. O cliente pode agendar um horário ou comprar cosméticos pelo WhatsApp.</p>
+          <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </article>
+        <article data-type="landing">
+          <svg class="project-icon" viewBox="0 0 24 24"><path d="M12 20C1 20 2 9 2 9s10 0 10 11Zm0 0C23 20 22 9 22 9s-10 0-10 11Zm-5-9c0-4 5-9 5-9s5 5 5 9"/></svg>
+          <h3><a href="https://rafaelalves021.github.io/Studio-Carla-Gon-alves/" target="_blank" rel="noopener">Studio Carla Gonçalves<svg><use href="#arrow"/></svg></a></h3>
+          <p>Site de estética com galeria de antes e depois, informações sobre procedimentos de cílios e sobrancelhas e agendamento pelo WhatsApp.</p>
+          <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </article>
+        <article data-type="landing">
+          <svg class="project-icon" viewBox="0 0 24 24"><path d="m6 3 5 5-3 3-5-5 3-3Zm10 10 5 5-3 3-5-5 3-3Zm-6.5-3.5 5 5M2 9l4 4m12-2 4 4"/></svg>
+          <h3><a href="https://rafaelalves021.github.io/X-Academia/" target="_blank" rel="noopener">X-Academia<svg><use href="#arrow"/></svg></a></h3>
+          <p>Página para uma academia em Magalhães Bastos. Os visitantes podem comparar planos, conhecer as modalidades e agendar uma visita pelo WhatsApp.</p>
+          <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </article>
+        <article data-type="site">
+          <svg class="project-icon" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8 8l13 13M8 16 21 3"/></svg>
+          <h3><a href="https://rafaelalves021.github.io/Projeto-Barbearia/" target="_blank" rel="noopener">Barbearia Real<svg><use href="#arrow"/></svg></a></h3>
+          <p>Site institucional para uma barbearia em Realengo. Reúne preços, planos mensais e avaliações, com seleção do serviço antes do agendamento.</p>
+          <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
+        </article>
+      </div>
+      <a class="more" href="https://github.com/RafaelAlves021?tab=repositories" target="_blank" rel="noopener">Mais projetos no GitHub <svg><use href="#arrow"/></svg></a>
+    </section>
 
-<footer class="footer">
-  <span>feito por Rafael Alves — 2026</span>
-</footer>
-
-<script src="script.js"></script>
+    <section class="wrap section contact" id="contato" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Vamos conversar?</h2>
+        <p>Estou disponível para projetos freelance e oportunidades de estágio em TI.</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="mailto:rflads23@gmail.com"><svg><use href="#mail"/></svg> Enviar e-mail</a>
+        <a class="btn" href="https://wa.me/5521974785135" target="_blank" rel="noopener">WhatsApp <svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© <span id="year">2026</span> Rafael Alves</span>
+    <a href="#topo">Voltar ao topo <svg><use href="#down"/></svg></a>
+  </footer>
 </body>
 </html>
